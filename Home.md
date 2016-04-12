@@ -15,3 +15,5 @@
 
 * different behaviour
  - predator 
+
+* better DNA
