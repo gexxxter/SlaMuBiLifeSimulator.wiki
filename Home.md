@@ -7,3 +7,11 @@
 * Sprite texture ✔
 * animated sprite texture
 * Audio effects
+* adding more attributes like:
+ - agility
+ - strenght
+ - vision
+ - carnivore, herbivore, omnivore, frugivore...
+
+* different behaviour
+ - predator 
